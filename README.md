@@ -245,10 +245,10 @@ La progresión visual comunica el argumento teórico: el adultocentrismo no "des
 **Mendelewicz Julián**
 Equipo de Investigación **"Niñez Plural"** (UBA / CONICET)
 
-Eje temático: *Lenguajes, formatos y dispositivos de experimentación en la Comunicación Pública de la Ciencia.*
+*Lenguajes, formatos y dispositivos de experimentación en la Comunicación Científica.*
 
 ---
 
 ## Licencia
 
-Este proyecto se distribuye con fines académicos y de divulgación científica. Para usos derivados, contactar al autor.
+Este proyecto se distribuye con fines académicos y de divulgación científica.
