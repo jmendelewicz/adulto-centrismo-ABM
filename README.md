@@ -8,6 +8,10 @@
 
 <br>
 
+<a href="https://www.uba.ar"><img src="docs/assets/uba.png" alt="Universidad de Buenos Aires" width="84"></a>
+
+[![Equipo Niñez Plural](https://img.shields.io/badge/Equipo_Ni%C3%B1ez_Plural-ICA_·_FFyL_·_UBA-1B4F72?style=for-the-badge)](https://antropologia.filo.uba.ar)
+
 ![NetLogo](https://img.shields.io/badge/NetLogo-7-6A1B9A?style=flat-square)
 ![ABM](https://img.shields.io/badge/modelo-basado_en_agentes-2E7D32?style=flat-square)
 ![Ciencias sociales](https://img.shields.io/badge/sociolog%C3%ADa_de_la_infancia-niñeces-E65100?style=flat-square)
